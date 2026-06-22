@@ -1,0 +1,18 @@
+[project]
+name = "vector-1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "alembic>=1.18.4",
+    "asyncpg>=0.31.0",
+    "fastapi[standard]>=0.138.0",
+    "pwdlib[argon2]>=0.3.0",
+    "pydantic>=2.13.4",
+    "pyjwt>=2.13.0",
+    "requests>=2.34.2",
+    "sqlalchemy[asyncio]>=2.0.51",
+    "tiktoken>=0.13.0",
+]
